@@ -82,6 +82,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 - [The Lantern Project](https://github.com/Northstrix/Lantern) - Addressable RGB LED strip controller you build as a pair: an ESP32 remote with 32 modes and 14 lock screens, talking to an ESP8266 that drives the strip. ([demo](https://www.instructables.com/DIY-Addressable-RGB-LED-Strip-Controller/))
 - [IRis](https://github.com/nruizneiman/IRis) - Handheld universal infrared remote built from a 30-pin ESP32 dev board, a 1.3-inch OLED, five buttons, a microSD module and one 18650 cell in a 3D-printed case: it learns the remotes you already have and sends Flipper-IRDB `.ir` files straight from the card. ([demo](https://github.com/nruizneiman/IRis/blob/592f5a4/docs/img/main.png))
 - [OpenProfalux](https://github.com/Isno-Open/OpenProfalux) - Firmware that turns an ESP32 and a CC1101 radio into a local MQTT bridge for sub-GHz roller shutters and gates (Somfy RTS, CAME, KeeLoq 868 MHz), with Home Assistant discovery and a web setup page.
+- [OpenXtraflame](https://github.com/Isno-Open/OpenXtraflame) - Firmware for Extraflame and Micronova pellet stoves that replaces the vendor cloud with local MQTT control from an ESP32, with Home Assistant discovery and a web interface.
 
 ### Radio & comms
 
