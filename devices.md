@@ -278,6 +278,12 @@ ESP32-S3 at 240 MHz with 8 MB octal PSRAM and 16 MB flash, four MEMS microphones
 an ES7210 codec, ES8311 audio output and a WS2812 LED chain.
 [Board repository](https://github.com/mfkiwl/ESP32-S3-HMI-DevKit)
 
+## SmartArduino ESPP4-A dev board
+
+ESP32-P4 with dual-band (2.4 and 5 GHz) Wi-Fi and BLE inside the ESPP4-A module, a 480x854
+MIPI-DSI touch screen, a GC4023 MIPI-CSI camera, ES8311 audio and a microSD slot.
+[Product page](https://www.doiting.com/product/esp32-p4-development-board-with-espp4-a-module-dual-core-risc-v-dual-band-wi-fi-6-bluetooth-5-4-mipi/)
+
 ## No single device
 
 These projects name no device, and inventing one would misrepresent them. What each takes
