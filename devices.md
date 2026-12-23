@@ -284,6 +284,13 @@ ESP32-P4 with dual-band (2.4 and 5 GHz) Wi-Fi and BLE inside the ESPP4-A module,
 MIPI-DSI touch screen, a GC4023 MIPI-CSI camera, ES8311 audio and a microSD slot.
 [Product page](https://www.doiting.com/product/esp32-p4-development-board-with-espp4-a-module-dual-core-risc-v-dual-band-wi-fi-6-bluetooth-5-4-mipi/)
 
+## UNIHIKER K10
+
+DFRobot board built on the ESP32-S3 (16 MB flash, 8 MB PSRAM) with a 2.8-inch 240x320
+display, 2 MP camera, microphone, speaker, RGB LEDs, and temperature, humidity,
+light, and accelerometer sensors.
+[Product page](https://www.dfrobot.com/product-2904.html)
+
 ## No single device
 
 These projects name no device, and inventing one would misrepresent them. What each takes
