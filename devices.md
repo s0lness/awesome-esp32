@@ -312,3 +312,4 @@ instead:
 - **Tasmota, WLED, Meshtastic, ESPHome, xiaozhi-esp32**: firmware ecosystems running on
   hundreds to thousands of boards. Each publishes the compatibility list; no short answer
   here would be true.
+- **Rotating Flower**: an ESP32-C3 SuperMini, a 5 V 28BYJ-48 stepper motor (1:16 gearbox), a ULN2003 driver board and a KY-016 RGB LED module, all wired by hand for a 3D-printed daisy.
