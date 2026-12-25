@@ -59,6 +59,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 - [esp_busy_tag](https://github.com/khlebobul/esp_busy_tag) - Open-source Busy Tag alternative that shows a FREE/BUSY/MEETING availability sign full-screen, switched with the onboard button or driven from a computer over USB serial, with a printable table dock. `Waveshare ESP32-S3-Touch-AMOLED-1.8`
 - [esp-notify](https://github.com/fkhadra/esp-notify) - Desk status monitor that polls GitHub, Cloudflare, Tailscale, Anthropic and OpenAI status pages, shows the worst severity on an RGB LED, and displays notifications pushed over HTTP. ([demo](https://github.com/fkhadra/esp-notify/blob/main/docs/images/status-list.jpg)) `Waveshare ESP32-C6-LCD-1.47`
 - [linuxcnc-wireless-display](https://github.com/DominicZe-DZ/linuxcnc-wireless-display) - Round display that sits next to a CNC mill and shows spindle RPM, feed, DRO and machine state from LinuxCNC over Wi-Fi, read-only by default, with signed OTA updates served by the LinuxCNC PC. ([demo](https://www.youtube.com/watch?v=hc-3DxGRdGc)) `Waveshare ESP32-S3-Touch-LCD-2.8C`
+- [Rotating Flower](https://github.com/dalaofei1154/rotating-flower) - The petals of this 3D-printed daisy spin while Codex works, and the pot lights up when Codex needs your input. ([demo](https://github.com/user-attachments/assets/f6ea34b5-76c4-4571-9aa7-4811f79ccf80))
 
 ### Play
 
