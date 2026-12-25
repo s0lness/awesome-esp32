@@ -132,6 +132,8 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 
 ### Utilities & SDKs
 
+- [OceanRemote ESP Web Flasher](https://oceanremote.net/tools/esp-web-flasher/) - Free no-login browser `.bin` flasher and serial monitor for ESP32/ESP8266 over Desktop Web Serial and Android Chrome USB OTG via WebUSB (CP210x, CH340, FTDI, CDC).
+- [OceanRemote Safe GPIO Pin Checker](https://oceanremote.net/tools/gpio-pin-checker/) - Interactive GPIO conflict checker for 192 boards and 400+ components catching ESP32 ADC2+Wi-Fi conflicts, boot-strapping pins, flash pins, and input-only GPIOs.
 - [ESP Web Tools](https://github.com/esphome/esp-web-tools) - Flash firmware from the browser over WebSerial, no toolchain installed.
 - [openHASP](https://github.com/HASwitchPlate/openHASP) - Build custom touchscreen control panels for home automation, driven over MQTT.
 - [psiop](https://github.com/aap/psiop) - A compact software 3D rendering library for the ESP32. ([demo](https://x.com/Alacritic_Super/status/2089987821352403387))
