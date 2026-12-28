@@ -321,3 +321,4 @@ instead:
   hundreds to thousands of boards. Each publishes the compatibility list; no short answer
   here would be true.
 - **Rotating Flower**: an ESP32-C3 SuperMini, a 5 V 28BYJ-48 stepper motor (1:16 gearbox), a ULN2003 driver board and a KY-016 RGB LED module, all wired by hand for a 3D-printed daisy.
+- **AI State Dock**: an ESP32-P4 board wired to a separate DSI touchscreen, with a Windows PC rendering the room. The filmed build pairs a HWAYEH ESP32-P4-WIFI6 with a [Waveshare 4.3-DSI-TOUCH-A](https://docs.waveshare.com/4.3-DSI-TOUCH-A).
