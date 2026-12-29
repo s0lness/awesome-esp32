@@ -321,3 +321,4 @@ instead:
   hundreds to thousands of boards. Each publishes the compatibility list; no short answer
   here would be true.
 - **Rotating Flower**: an ESP32-C3 SuperMini, a 5 V 28BYJ-48 stepper motor (1:16 gearbox), a ULN2003 driver board and a KY-016 RGB LED module, all wired by hand for a 3D-printed daisy.
+- **Kanti TTS**: an ESP32-C3 development board, an LM386 amplifier and a small speaker, wired by you, or an Olimex ESP32-P4-PC.
