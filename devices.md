@@ -321,3 +321,4 @@ instead:
   hundreds to thousands of boards. Each publishes the compatibility list; no short answer
   here would be true.
 - **Rotating Flower**: an ESP32-C3 SuperMini, a 5 V 28BYJ-48 stepper motor (1:16 gearbox), a ULN2003 driver board and a KY-016 RGB LED module, all wired by hand for a 3D-printed daisy.
+- **esp32-mini-ai-desktop-companion-robot**: an ESP32 DevKit Type-C, a 1.3-inch 128x64 I2C OLED display (SSD1306/SH1106), a TTP223 capacitive touch sensor, and a piezo buzzer, wired by you. The README lists the pin map and Arduino IDE flashing steps.
