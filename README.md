@@ -45,6 +45,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 - [VibeKeys](https://github.com/second-state/vibekeys_firmware) - Rust firmware for an AI coding keypad: keys that act as a Bluetooth keyboard for Claude Code, push-to-talk voice typing through a Whisper service you configure, a status list of every running agent session on the LCD, and a remote mode that mirrors and drives a live agent terminal over MQTT. ([demo](https://www.youtube.com/watch?v=zwyKeRirJW0)) `VibeKeys Max`
 - [esp32-thinks](https://github.com/raullenchai/esp32-thinks) - Voice assistant firmware that wakes on "Hi, ESP" or a push-to-talk knob and speaks answers from any OpenAI-compatible speech-to-text, chat and text-to-speech endpoints. ([demo](https://x.com/Raullen/status/2110821744684814745)) `SenseCAP Watcher W1-B`
 - [k10-delta](https://github.com/Jacobcdsmith/k10-delta) - Self-modifying autonomous agent living on a UNIHIKER K10: a host cognition loop rewrites its own Python at runtime behind AST-validated safety gates and drives the device's display, LEDs, sensors, and speaker over MCP. `UNIHIKER K10`
+- [esp32-mini-ai-desktop-companion-robot](https://github.com/AveshTechnologies/esp32-mini-ai-desktop-companion-robot) - Starter Arduino sketch for an ESP32 desk companion with animated 128x64 OLED eyes, TTP223 capacitive touch petting reactions, and piezo buzzer chirps. ([demo](https://aveshtech.in/videos/luffy-prototype-demo/))
 
 ### Displays & ambient
 
