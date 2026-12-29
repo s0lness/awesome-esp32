@@ -140,6 +140,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 - [platformio.mcp](https://github.com/powerdragonfire/platformio.mcp) - MCP server so Claude Code, Cursor or any AI agent can build, flash and debug an ESP32 through PlatformIO: pass/fail verdicts from the boot log, Guru Meditation backtraces decoded to source lines, flash and RAM size reports.
 - [onnx-wakeword](https://github.com/voicute/onnx-wakeword) - Offline wake word and keyword spotting engine running small TFLite models on an ESP32-S3, with free demo models and custom keywords trained on voicute.com, a paid service. ([demo](https://www.youtube.com/shorts/paNkv9Zdxx0)) `ESP32-S3-HMI-DevKit`
 - [cydui](https://github.com/gventino/cydui) - Touch UI library in plain C99 for ESP-IDF, with buttons, lists, text fields, an on-screen keyboard and themes, using no malloc and no framebuffer. `Sunton ESP32-2432S028R`
+- [Kanti TTS](https://github.com/kantiai/kanti-tts) - English text to speech in 254 KB of plain C99, voice, engine and pronunciation dictionary included, with firmware for the ESP32-C3 (slower than real time) and the ESP32-P4 (faster than real time). ([demo](https://kantiai.com/#boards))
 
 ### Emulators & simulators
 
