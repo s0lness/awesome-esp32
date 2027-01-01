@@ -77,6 +77,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 ### Robots
 
 - [MicroLink Crawler](https://github.com/GEH00073/MicroLink_Crawler) - Pocket FPV exploration rover on 7 mm 3D-printed linked tracks, needing all four of an M5Stamp Pico for the motors, an M5Stack AtomS3R-CAM for live video and red-object detection, an M5Stack Atom JoyStick to drive it, and an M5Stack Core2 as the monitor. ([demo](https://www.hackster.io/user2729037/microlink-crawler-379ff1)) `M5Stamp Pico` and `M5Stack AtomS3R-CAM` and `M5Stack Atom JoyStick` and `M5Stack Core2`
+- [autonomous-rc-car](https://github.com/s5667/autonomous-rc-car) - Obstacle-avoiding car built on an ESP32 dev board that sweeps an HC-SR04 on a servo and streams each scan over ESP-NOW to a handheld touchscreen controller that draws it live and can take over driving. ([demo](https://github.com/s5667/autonomous-rc-car/blob/main/media/demo.gif)) `Sunton ESP32-2432S028R`
 
 ### Home & control
 
