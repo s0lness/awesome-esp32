@@ -45,6 +45,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 - [VibeKeys](https://github.com/second-state/vibekeys_firmware) - Rust firmware for an AI coding keypad: keys that act as a Bluetooth keyboard for Claude Code, push-to-talk voice typing through a Whisper service you configure, a status list of every running agent session on the LCD, and a remote mode that mirrors and drives a live agent terminal over MQTT. ([demo](https://www.youtube.com/watch?v=zwyKeRirJW0)) `VibeKeys Max`
 - [esp32-thinks](https://github.com/raullenchai/esp32-thinks) - Voice assistant firmware that wakes on "Hi, ESP" or a push-to-talk knob and speaks answers from any OpenAI-compatible speech-to-text, chat and text-to-speech endpoints. ([demo](https://x.com/Raullen/status/2110821744684814745)) `SenseCAP Watcher W1-B`
 - [k10-delta](https://github.com/Jacobcdsmith/k10-delta) - Self-modifying autonomous agent living on a UNIHIKER K10: a host cognition loop rewrites its own Python at runtime behind AST-validated safety gates and drives the device's display, LEDs, sensors, and speaker over MCP. `UNIHIKER K10`
+- [AI State Dock](https://github.com/51909058-cpu/ai-state-dock) - Touchscreen desk companion that shows up to four coding agents as roommates in a Windows-rendered scene and lets you tap each one to check its status. ([demo](https://51909058-cpu.github.io/ai-state-dock/media/prototype.mp4))
 
 ### Displays & ambient
 
@@ -140,7 +141,7 @@ Elsewhere, write-ups by @ardchain posted as threads on X (third-party, not repo 
 - [platformio.mcp](https://github.com/powerdragonfire/platformio.mcp) - MCP server so Claude Code, Cursor or any AI agent can build, flash and debug an ESP32 through PlatformIO: pass/fail verdicts from the boot log, Guru Meditation backtraces decoded to source lines, flash and RAM size reports.
 - [onnx-wakeword](https://github.com/voicute/onnx-wakeword) - Offline wake word and keyword spotting engine running small TFLite models on an ESP32-S3, with free demo models and custom keywords trained on voicute.com, a paid service. ([demo](https://www.youtube.com/shorts/paNkv9Zdxx0)) `ESP32-S3-HMI-DevKit`
 - [cydui](https://github.com/gventino/cydui) - Touch UI library in plain C99 for ESP-IDF, with buttons, lists, text fields, an on-screen keyboard and themes, using no malloc and no framebuffer. `Sunton ESP32-2432S028R`
-- [Kanti TTS](https://github.com/kantiai/kanti-tts) - English text to speech in 254 KB of plain C99, voice, engine and pronunciation dictionary included, with firmware for the ESP32-C3 (slower than real time) and the ESP32-P4 (faster than real time). ([demo](https://kantiai.com/#boards))
+- [Kanti TTS](https://github.com/kantiai/kanti-tts) - English text to speech in 254 KB of plain C99, voice, engine and pronunciation dictionary included, with firmware for the ESP32-C3 and the ESP32-P4. ([demo](https://kantiai.com/#board))
 
 ### Emulators & simulators
 
