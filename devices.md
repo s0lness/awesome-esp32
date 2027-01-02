@@ -291,6 +291,11 @@ display, 2 MP camera, microphone, speaker, RGB LEDs, and temperature, humidity,
 light, and accelerometer sensors.
 [Product page](https://www.dfrobot.com/product-2904.html)
 
+## CLOCTECK HoloCubic
+
+ESP32-S3, 8 MB PSRAM, 320x240 display viewed through an optical prism, microSD slot and Bluetooth gamepad support.
+[Product page](https://clocteck.com/products/clocteck-holographic-smart-display)
+
 ## No single device
 
 These projects name no device, and inventing one would misrepresent them. What each takes
