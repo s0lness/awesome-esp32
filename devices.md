@@ -291,6 +291,12 @@ display, 2 MP camera, microphone, speaker, RGB LEDs, and temperature, humidity,
 light, and accelerometer sensors.
 [Product page](https://www.dfrobot.com/product-2904.html)
 
+## LCDWIKI ES3C28P
+
+ESP32-S3 (N16R8), 2.8-inch 240x320 LCD with FT6336 capacitive touch.
+
+[Product page](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display)
+
 ## No single device
 
 These projects name no device, and inventing one would misrepresent them. What each takes
